@@ -1,6 +1,6 @@
 # YOY AI — **You Own Your AI**
 
-### A free, open-source AI agent that actually runs your computer.
+### A free, source-available AI agent that actually runs your computer.
 
 Not a chatbot. Not a search box. YOY lives on your machine — it clicks, types, browses,
 controls your apps, builds real documents, and **finishes the job** while you do something else.
@@ -9,7 +9,7 @@ controls your apps, builds real documents, and **finishes the job** while you do
 
 [![Website](https://img.shields.io/badge/Website-yoyai.io-1a1a1a?style=for-the-badge)](https://yoyai.io)
 [![Download](https://img.shields.io/badge/Download-Latest%20Release-2ea44f?style=for-the-badge)](https://github.com/yoy-ai/yoyai-app/releases/latest)
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge)](https://github.com/yoy-ai/yoyai-app/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/License-PolyForm%20Shield%201.0.0-orange?style=for-the-badge)](https://github.com/yoy-ai/yoyai-app/blob/main/LICENSE)
 [![Platforms](https://img.shields.io/badge/macOS%20%7C%20Windows-Cross--platform-lightgrey?style=for-the-badge)](#-download)
 
 ---
@@ -29,7 +29,7 @@ That single difference — **from *telling* to *doing*** — is the whole produc
 | Can it use your logged-in browser? | No | **Yes** — your sessions, your accounts |
 | Does it finish long jobs? | No | **Yes** — runs tasks to completion, reports back |
 | Works while you sleep? | No | **Yes** — scheduled tasks run unattended |
-| Is it free and open source? | No | **Yes** — Apache-2.0, read every line |
+| Is it free? | No | **Yes** — free to use, source-available |
 
 ---
 
@@ -51,7 +51,7 @@ We are a **small team** with a simple, stubborn idea:
 So we built it that way:
 
 - **Free.** Not a trial. Not a tier. Free.
-- **Open source (Apache-2.0).** Read every line. Audit it. Fork it. Build on it.
+- **Source-available (PolyForm Shield 1.0.0).** Read every line. Audit it. Self-host it.
 - **Bring your own model key (BYOK).** Pay whoever you want, or run a local model. We don't take a cut of your intelligence.
 - **Yours on disk.** Your memory, your files, your data — on your machine, not in a rented database.
 - **23 languages, on day one.** English, 繁體中文, 简体中文, 日本語, 한국어, हिन्दी, العربية, Español, Français, Deutsch, Português, Русский, ไทย, Tiếng Việt, Türkçe, Українська, Bahasa Indonesia, Bahasa Melayu, Italiano, Nederlands, Polski, Filipino — and more coming.
@@ -200,24 +200,28 @@ developer" warning. If you still see a prompt: right-click → Open.
 
 | Repo | What it is |
 |---|---|
-| **[yoyai-app](https://github.com/yoy-ai/yoyai-app)** | The app — full source code, issues, discussions, releases |
+| **[yoyai-app](https://github.com/yoy-ai/yoyai-app)** | The app — releases, issues, discussions |
 | **[registry](https://github.com/yoy-ai/registry)** | Live model registry the app reads weekly (open data) |
 | **yoy-ai** (this repo) | Profile README only — no source code here |
 
 ---
 
-## 🔓 Open source
+## 🔓 Source-available
 
-**Apache License 2.0** — permissive, patent-safe, business-friendly. You may use, modify
-and distribute YOY, including commercially. If you modify it, keep the notice. That's it.
+**PolyForm Shield License 1.0.0** — YOY AI Agent is **source-available** under the
+**PolyForm Shield License 1.0.0** — see
+[LICENSE](https://github.com/yoy-ai/yoyai-app/blob/main/LICENSE). You may use, modify,
+self-host and redistribute it for any purpose that does **not** compete with YOY AI.
+Personal, internal-business and non-competing commercial use are permitted; you may not
+use it to build or ship a competing product.
 
 **Contributor License Agreement (CLA).** We ask contributors to sign a lightweight CLA
 before a pull request is merged. You keep your copyright; you grant the project the rights
-it needs to ship your contribution under Apache 2.0 now and in future versions.
+it needs to ship your contribution under the PolyForm Shield License now and in future
+versions.
 
 **Trademark.** The **YOY AI** name, wordmark and logo are trademarks of YOY AI Limited.
-Apache 2.0 grants rights to the *code*, not to our brand. Fork and build freely — just
-don't ship under our name in a way that implies it's official.
+The code licence grants rights to the *code*, not to our brand.
 Full policy: [`TRADEMARK.md`](https://github.com/yoy-ai/yoyai-app/blob/main/TRADEMARK.md)
 
 ---
