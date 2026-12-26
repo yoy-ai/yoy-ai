@@ -233,47 +233,23 @@ self-host and redistribute it for any purpose that does **not** compete with YOY
 Personal, internal-business and non-competing commercial use are permitted; you may not
 use it to build or ship a competing product.
 
-**Contributor License Agreement (CLA).** We ask contributors to sign a lightweight CLA
-before a pull request is merged. You keep your copyright; you grant the project the rights
-it needs to ship your contribution under the PolyForm Shield License now and in future
-versions.
-
 **Trademark.** The **YOY AI** name, wordmark and logo are trademarks of YOY AI Limited.
 The code licence grants rights to the *code*, not to our brand.
 Full policy: [`TRADEMARK.md`](https://github.com/yoy-ai/yoyai-app/blob/main/TRADEMARK.md)
 
 ---
 
-## 🤝 Contributing
+## 💬 Feedback
 
-**We actively want contributors — and we mean it.** Bug reports, fixes, features, docs,
-translations, accessibility mappings — all welcome. You don't need permission to care about
-this project.
+YOY AI Agent is **source-available — not open source**. Pull requests are not accepted, so
+there is no CLA to sign and no fork-and-PR workflow.
 
-```bash
-# Fork, then:
-git clone https://github.com/<you>/yoyai-app.git
-cd yoyai-app
-# follow CONTRIBUTING.md for setup
-```
+**Bug reports and feature requests** → [open an issue](https://github.com/yoy-ai/yoyai-app/issues) with your OS,
+YOY version, and what you asked it to do.
 
-**Before you open a PR:**
-- Read [`CONTRIBUTING.md`](https://github.com/yoy-ai/yoyai-app/blob/main/CONTRIBUTING.md) — branch naming, commit style, test commands.
-- Run the test suite for the area you touched.
-- One logical change per PR. Small PRs get reviewed fast.
-- Sign the CLA (a bot prompts you on your first PR).
-
-**Good first contributions:** documentation gaps · platform-specific quirks (a Windows app
-that misbehaves) · accessibility-tree mappings for a popular app · **translations** ·
-model registry entries.
-
-**Reporting a bug:** use the issue template and include your OS, YOY version, and what you
-asked it to do. The more concrete, the faster it's fixed.
-
-**Ideas and questions:** open a [discussion](https://github.com/yoy-ai/yoyai-app/discussions).
+**Ideas and questions** → [Discussions](https://github.com/yoy-ai/yoyai-app/discussions).
 
 ---
-
 ## 📣 Releases
 
 Every release ships with notes describing what changed, what was fixed, and what to know
