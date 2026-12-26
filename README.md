@@ -12,6 +12,10 @@ controls your apps, builds real documents, and **finishes the job** while you do
 [![License](https://img.shields.io/badge/License-PolyForm%20Shield%201.0.0-orange?style=for-the-badge)](https://github.com/yoy-ai/yoyai-app/blob/main/LICENSE)
 [![Platforms](https://img.shields.io/badge/macOS%20%7C%20Windows-Cross--platform-lightgrey?style=for-the-badge)](#-download)
 
+> 🎄 **[1.7.4 — Christmas Release is out](https://github.com/yoy-ai/yoyai-app/releases/latest).**
+> YOY now answers you on **Telegram** — voice replies in every language (Cantonese included), images and albums,
+> live browser mirroring, one-tap login gates. Message it from your phone; it goes to work on your computer.
+
 ---
 
 ## ⚡ What YOY is, in 15 seconds
