@@ -66,6 +66,20 @@ something people stand on, not something they report to.
 
 Start simple. Go as deep as you need.
 
+### 📱 Telegram — your AI, in your pocket
+
+YOY runs on your computer, and you reach it from Telegram. Ask it from the train,
+it drives your real browser at home, and the answer — plus a voice note, if you
+want one — lands in your chat.
+
+- **Voice replies in every language** — Cantonese included, built in, no setup
+- **Images arrive as a clean album** (up to 10 at once); send it a photo, a voice
+  note or a GIF and it receives all of it
+- **You watch it work, live** — replies stream in as YOY writes them, and its
+  browser card is mirrored into the chat
+- 👀 👍 😢 **every message carries its outcome**
+- **Login and CAPTCHA gates** come to you as inline buttons, right in the chat
+
 ### 🖥️ Desktop automation — *it moves the mouse, not just the chat*
 
 YOY controls your real computer: reads the screen, finds the right button, clicks it, types
